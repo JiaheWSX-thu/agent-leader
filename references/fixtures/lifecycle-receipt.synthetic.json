@@ -1,0 +1,22 @@
+{
+  "agent_id": "agent-synthetic-backend",
+  "role": "backend-implementation-engineer",
+  "handoff_ref": "handoffs/W2-backend.synthetic.yaml",
+  "destroy": {
+    "destroyed": true,
+    "receipt_id": "destroy-synthetic-01"
+  },
+  "context": {
+    "context_freed": true,
+    "receipt_id": "context-synthetic-01"
+  },
+  "cache": {
+    "cache_cleared": true,
+    "receipt_id": "cache-synthetic-01"
+  },
+  "post_check": {
+    "state": "destroyed",
+    "checked_at": "2026-01-01T00:00:00Z"
+  },
+  "validation": "passed"
+}
